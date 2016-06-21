@@ -23,3 +23,5 @@ After that, go into app/java/com/james/wallpapers in the panel. Right click on t
 ### Step 3:
 Then open app/manifests/AndroidManifest.xml. Near the top of the screen there should be an attribute titled 'package="com.james.wallpapers"'. Change it to "com.[something].[something else]" based on what you just renamed the folders to. Do the same for the applicationId attribute in Gradle Scripts/build.gradle (Module: app). 
 
+[Next Page](https://github.com/TheAndroidMaster/Wallpapers/wiki/Changing-Resources)
+
