@@ -15,3 +15,5 @@ Most of the colors used in the app can be changed in app/res/values/colors.xml. 
 
 ## Wallpaper Sources
 All of the wallpapers in the app essentially come from app/java/com/[something]/[something else]/Supplier. A few sample configurations of this file are available on the next page, however it is currently configured to use arrays stored inside app/res/values/strings.xml. 
+
+[Next Page](https://github.com/TheAndroidMaster/Wallpapers/wiki/The-Supplier)
